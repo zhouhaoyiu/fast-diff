@@ -10,7 +10,7 @@
   ],
   "devDependencies": {
     "lodash": "~4.17.21",
-    "nyc": "~15.1.0",
+    "nyc": "~18.0.0",
     "seedrandom": "~3.0.5"
   },
   "repository": {
